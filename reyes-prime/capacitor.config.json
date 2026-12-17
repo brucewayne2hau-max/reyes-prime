@@ -1,0 +1,3 @@
+{ "appId": "com.reyes.prime", "appName": "Reyes Prime", "webDir": "www", "backgroundColor": "#08090b",
+  "server": { "androidScheme": "http", "cleartext": true },
+  "android": { "allowMixedContent": true } }

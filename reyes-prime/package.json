@@ -1,0 +1,25 @@
+{
+  "name": "reyes-prime",
+  "version": "2.0.0",
+  "description": "Reyes Prime",
+  "author": "Reyes Group",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis --publish never"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.0.0" },
+  "build": {
+    "appId": "com.reyes.prime",
+    "productName": "Reyes Prime",
+    "files": ["electron/**", "www/**"],
+    "artifactName": "ReyesPrime-Setup.${ext}",
+    "win": { "target": "nsis" },
+    "nsis": { "oneClick": true, "perMachine": false, "createDesktopShortcut": true }
+  }
+}
